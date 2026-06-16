@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoFazenda: O Desafio do Agro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>EcoFazenda 🌾</h1>
+            <p>Equilibre sua produção e proteja o meio ambiente!</p>
+        </header>
+
+        <section class="status-panel">
+            <div class="status-item">
+                <span class="icon">💰</span>
+                <span class="label">Moedas:</span>
+                <span id="dinheiro" class="value">100</span>
+            </div>
+            <div class="status-item">
+                <span class="icon">🌱</span>
+                <span class="label">Produção:</span>
+                <span id="producao" class="value">50%</span>
+            </div>
+            <div class="status-item">
+                <span class="icon">🌳</span>
+                <span class="label">Meio Ambiente:</span>
+                <span id="ambiente" class="value">50%</span>
+            </div>
+        </section>
+
+        <main class="game-box">
+            <div id="cenario-texto">
+                Você acabou de assumir a gestão da fazenda. Seu objetivo é manter as finanças e a produção altas, sem deixar a saúde do meio ambiente zerar!
+            </div>
+            <div class="actions" id="botoes-acao">
+                <button onclick="iniciarJogo()">Começar Desafio</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
